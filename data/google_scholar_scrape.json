@@ -98,6 +98,20 @@
     "year": "2021"
   },
   {
+    "authors": "CJ Pigart, KA Cohen, R McDanal, JL Schleider, KM Cooper",
+    "citation_id": "e6T8gFsAAAAJ:QIV2ME_5wuYC",
+    "cited_by": {
+      "cites_id": "1137236334285501667",
+      "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1137236334285501667",
+      "serpapi_link": "https://serpapi.com/search.json?cites=1137236334285501667&engine=google_scholar&hl=en",
+      "value": 27
+    },
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=e6T8gFsAAAAJ&citation_for_view=e6T8gFsAAAAJ:QIV2ME_5wuYC",
+    "publication": "PLOS Mental Health 2 (8), e0000364, 2025",
+    "title": "STEM, gender, and mental health: Understanding depression and anxiety in a national undergraduate sample",
+    "year": "2025"
+  },
+  {
     "authors": "A Ghosh, KA Cohen, L Jans, CA Busch, R McDanal, Y Yang, KM Cooper, ...",
     "citation_id": "e6T8gFsAAAAJ:Se3iqnhoufwC",
     "cited_by": {
@@ -110,20 +124,6 @@
     "publication": "JMIR Mental Health 10, e48926, 2023",
     "title": "A digital single-session intervention (project engage) to address fear of negative evaluation among college students: Pilot randomized controlled trial",
     "year": "2023"
-  },
-  {
-    "authors": "CJ Pigart, KA Cohen, R McDanal, JL Schleider, KM Cooper",
-    "citation_id": "e6T8gFsAAAAJ:QIV2ME_5wuYC",
-    "cited_by": {
-      "cites_id": "1137236334285501667",
-      "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1137236334285501667",
-      "serpapi_link": "https://serpapi.com/search.json?cites=1137236334285501667&engine=google_scholar&hl=en",
-      "value": 26
-    },
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=e6T8gFsAAAAJ&citation_for_view=e6T8gFsAAAAJ:QIV2ME_5wuYC",
-    "publication": "PLOS Mental Health 2 (8), e0000364, 2025",
-    "title": "STEM, gender, and mental health: Understanding depression and anxiety in a national undergraduate sample",
-    "year": "2025"
   },
   {
     "authors": "A Ghosh, R McDanal, JL Schleider",
