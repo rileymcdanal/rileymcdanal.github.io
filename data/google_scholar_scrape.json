@@ -34,7 +34,7 @@
       "cites_id": "16923199288543774954,4460954877581045182",
       "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16923199288543774954,4460954877581045182",
       "serpapi_link": "https://serpapi.com/search.json?cites=16923199288543774954%2C4460954877581045182&engine=google_scholar&hl=en",
-      "value": 62
+      "value": 63
     },
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=e6T8gFsAAAAJ&citation_for_view=e6T8gFsAAAAJ:Tyk-4Ss8FVUC",
     "publication": "Behavior Therapy 53 (2), 376-391, 2022",
@@ -48,7 +48,7 @@
       "cites_id": "4977565092747468865",
       "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4977565092747468865",
       "serpapi_link": "https://serpapi.com/search.json?cites=4977565092747468865&engine=google_scholar&hl=en",
-      "value": 57
+      "value": 58
     },
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=e6T8gFsAAAAJ&citation_for_view=e6T8gFsAAAAJ:ufrVoPGSRksC",
     "publication": "Internet Interventions 33, 100633, 2023",
@@ -84,6 +84,20 @@
     "year": "2022"
   },
   {
+    "authors": "A Ghosh, KA Cohen, L Jans, CA Busch, R McDanal, Y Yang, KM Cooper, ...",
+    "citation_id": "e6T8gFsAAAAJ:Se3iqnhoufwC",
+    "cited_by": {
+      "cites_id": "9330229722842732016",
+      "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9330229722842732016",
+      "serpapi_link": "https://serpapi.com/search.json?cites=9330229722842732016&engine=google_scholar&hl=en",
+      "value": 28
+    },
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=e6T8gFsAAAAJ&citation_for_view=e6T8gFsAAAAJ:Se3iqnhoufwC",
+    "publication": "JMIR Mental Health 10, e48926, 2023",
+    "title": "A digital single-session intervention (project engage) to address fear of negative evaluation among college students: Pilot randomized controlled trial",
+    "year": "2023"
+  },
+  {
     "authors": "EM Inman, RM Bermejo, R McDanal, B Nelson, LL Richmond, ...",
     "citation_id": "e6T8gFsAAAAJ:Y0pCki6q_DkC",
     "cited_by": {
@@ -110,20 +124,6 @@
     "publication": "PLOS Mental Health 2 (8), e0000364, 2025",
     "title": "STEM, gender, and mental health: Understanding depression and anxiety in a national undergraduate sample",
     "year": "2025"
-  },
-  {
-    "authors": "A Ghosh, KA Cohen, L Jans, CA Busch, R McDanal, Y Yang, KM Cooper, ...",
-    "citation_id": "e6T8gFsAAAAJ:Se3iqnhoufwC",
-    "cited_by": {
-      "cites_id": "9330229722842732016",
-      "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9330229722842732016",
-      "serpapi_link": "https://serpapi.com/search.json?cites=9330229722842732016&engine=google_scholar&hl=en",
-      "value": 27
-    },
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=e6T8gFsAAAAJ&citation_for_view=e6T8gFsAAAAJ:Se3iqnhoufwC",
-    "publication": "JMIR Mental Health 10, e48926, 2023",
-    "title": "A digital single-session intervention (project engage) to address fear of negative evaluation among college students: Pilot randomized controlled trial",
-    "year": "2023"
   },
   {
     "authors": "A Ghosh, R McDanal, JL Schleider",
